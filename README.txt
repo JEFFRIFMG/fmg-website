@@ -31,6 +31,7 @@ FILES:
 - careers.html .......... Careers
 - news.html ............. Press & News (listing)
 - news-finmedia-launch.html ... Sample news article (template to clone)
+- affiliates-prop-trading.html ... Insight article: Affiliates in prop trading
 - contact.html .......... Contact
 
 SHARED (required — keep alongside the pages):
@@ -38,6 +39,7 @@ SHARED (required — keep alongside the pages):
 - brand.js .............. All animations/interactions
 - ft-award-reveal.mp4 ... Award video used on awards.html
 - .htaccess ............. Clean-URL rules for Apache (Hostinger)
+- assets/images/ ........ Folder for article cover images and other image assets
 
 NOTES:
 - All files must stay in the SAME folder. They link to each other by filename.

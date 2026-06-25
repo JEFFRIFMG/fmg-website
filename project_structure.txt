@@ -1,5 +1,9 @@
-﻿├── .htaccess
+﻿├── [assets]
+│   ├── [images]
+│   │   ├── affiliates-prop-trading-cover.png
+├── .htaccess
 ├── about.html
+├── affiliates-prop-trading.html
 ├── awards.html
 ├── brand.css
 ├── brand.js
@@ -21,6 +25,7 @@
 ├── news-finmedia-launch.html
 ├── news.html
 ├── partnerships.html
+├── project_structure.txt
 ├── README.txt
 ├── site.webmanifest
 ├── ventures.html
